@@ -29,6 +29,7 @@ def init():
 
     boy = Boy()
     game_world.add_object(boy, 1)
+    game_world.add_collision_pair('boy:ball',boy,None)
 
     # 바닥에 공 배치
     balls = [Ball(random.randint(300, 1600), 60, 0) for _ in range(20)]
@@ -36,9 +37,8 @@ def init():
 
     zombies = [Zombie() for _ in range(4)]
     game_world.add_objects(zombies,1)
-
+    game_world.add_collision_pair('zombie:ball',zombies[0],None)
     #충돌 검사 pair
-    game_world.add_collision_pair('boy:ball',boy,None)
     for ball in balls:
         game_world.add_collision_pair('boy:ball',None,ball)
 def update():
