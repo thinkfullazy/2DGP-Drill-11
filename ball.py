@@ -40,5 +40,6 @@ class Ball:
             game_world.remove_collision_object(self)
             game_world.add_collision_pair('boy:ball', None, self)
         elif group == 'zombie:ball':
-            pass
+            game_world.remove_object(self)
+            game_world.remove_collision_object(self)
 
