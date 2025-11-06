@@ -185,4 +185,4 @@ class Boy:
         if group == 'boy:ball':
             self.ball_count += 1
         elif group == 'boy:zombie':
-            pass
+            game_framework.quit()
