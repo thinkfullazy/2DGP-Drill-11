@@ -1,6 +1,7 @@
 from pico2d import *
 import game_world
 import game_framework
+from game_world import remove_collision_object
 
 PIXEL_PER_METER = (1.0 / 0.03)  # 1pixel = 3cm, 1m = 33.33 pixel
 GRAVITY = 9.8  # 중력 가속도 (m/s²)
@@ -36,5 +37,6 @@ class Ball:
             game_world.remove_object(self)
         elif group == 'grass:ball':
             self.stopped = True
+            game_world.remove_collision_object(self)
             game_world.add_collision_pair('boy:ball', None, self)
 
