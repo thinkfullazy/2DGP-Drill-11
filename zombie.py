@@ -64,4 +64,6 @@ class Zombie:
             if self.hp <= 0:
                 game_world.remove_collision_object(self)
                 game_world.remove_object(self)
+        elif group == 'zombie:boy':
+            pass
 
