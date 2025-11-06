@@ -40,7 +40,7 @@ def init():
     game_world.add_objects(zombies,1)
     for zombie in zombies:
         game_world.add_collision_pair('zombie:ball',zombie,None)
-        game_world.add_collision_pair('zombie:boy',None, zombie)
+        game_world.add_collision_pair('boy:zombie',None, zombie)
     #충돌 검사 pair
     for ball in balls:
         game_world.add_collision_pair('boy:ball',None,ball)
